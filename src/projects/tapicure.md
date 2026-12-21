@@ -19,6 +19,12 @@ Your business card, on your nail. A tiny chip sits inside a BIAB manicure, seale
 
 It's for the people wearing it, and for nail technicians who want to offer it in the chair. Ordering isn't open yet.
 
+## Why it exists
+
+First and foremost because it's cool, and fun, and why not?
+
+Second, so it can be a case study for [Golden Record Consulting](https://goldenrecordconsulting.com): as a subscription business, it can show what a best-in-class financial data setup looks like for a small and (hopefully) growing company.
+
 ## How it's built
 
 A small Cloudflare Worker in TypeScript, a static site with no framework, and a D1 database kept in the EU. Payments go through Stripe. The chip itself only holds a short link; everything else lives behind it, which is why the destination can change mid-manicure.
