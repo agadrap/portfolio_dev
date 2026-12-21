@@ -17,7 +17,7 @@ links:
 
 Your business card, on your nail. A tiny chip sits inside a BIAB manicure, sealed in like nail art, with no battery. Someone taps your nail with their phone and your Instagram, booking page or website opens. Each chip points to a short Tapicure address, so you can change where it goes from your phone at any time, and the chip stays where it is.
 
-It's for the people wearing it, and for nail technicians who want to offer it in the chair. Ordering isn't open yet.
+It's for the people wearing it, and for nail technicians who want to offer it in the chair. Ordering isn't open yet: see [tapicure.com](https://www.tapicure.com).
 
 ## Why it exists
 
