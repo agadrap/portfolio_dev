@@ -48,6 +48,7 @@
     "https://lifeintheukflashcards.com",
     "https://earbind.com",
     "https://elbow-app.com",
+    "https://www.tapicure.com",
     "https://github.com/agadrap",
     "https://www.linkedin.com/in/agnieszkadrapinska/",
     "https://x.com/dr_agniieszka",
@@ -473,6 +474,7 @@
         <li><a href="/projects/elbow/" style="color:#4af2a1;">elbow</a> — home-cleaning iOS app.</li>
         <li><a href="/projects/liuk/" style="color:#4af2a1;">life in the uk: flashcards</a> — citizenship test revision, web and iOS.</li>
         <li><a href="/projects/film/" style="color:#4af2a1;">bayley film club</a> — season-based film criticism.</li>
+        <li><a href="/projects/tapicure/" style="color:#4af2a1;">tapicure</a> — your business card, on your nail. Opening soon.</li>
       </ul>
       <p style="color:#3a6b52; font-size:11px; letter-spacing:0.1em; margin-bottom:8px;">// blog — works in progress</p>
       <p style="margin-bottom:8px;"><a href="/blog/" style="color:#4af2a1;">All posts →</a></p>
@@ -531,6 +533,7 @@
             <a class="nav-dropdown-item" href="/projects/liuk/">life in the uk</a>
             <a class="nav-dropdown-item" href="/projects/elbow/">elbow</a>
             <a class="nav-dropdown-item" href="/projects/earbind/">earbind</a>
+            <a class="nav-dropdown-item" href="/projects/tapicure/">tapicure</a>
           </div>
         </div>
         <button class="nav-item" id="nav-blog" onclick="showPage('blog')" aria-label="View blog page">blog</button>
@@ -630,19 +633,39 @@
           </div>
           <div class="tree-expand-wrap" id="tree-wrap-elbow">
             <div class="tree-line" style="cursor:pointer;" onclick="toggleTreeItem('elbow')">
-              <span class="tree-connector">│   └── </span>
+              <span class="tree-connector">│   ├── </span>
               <button class="tree-entry nested" onclick="event.stopPropagation(); toggleTreeItem('elbow')" role="treeitem" tabindex="0" aria-expanded="false" aria-controls="tree-body-elbow">elbow/</button>
               <span class="tree-comment"># home cleaning app</span>
               <span class="expand-icon dim" id="tree-icon-elbow" style="font-size:10px; margin-left:8px;">+</span>
             </div>
             <div class="tree-item-body" id="tree-body-elbow" style="max-height:0; overflow:hidden; transition:max-height 0.35s ease, opacity 0.35s ease; opacity:0;">
               <div style="display:flex; align-items:flex-start;">
-                <span class="tree-connector" style="flex-shrink:0; visibility:hidden; line-height:1;">│   └── </span>
+                <span class="tree-connector" style="flex-shrink:0; visibility:hidden; line-height:1;">│   ├── </span>
                 <div style="padding-bottom:12px; padding-top:2px;">
                   <p class="sec" style="font-size:12px; line-height:1.7; padding-bottom:8px;">A home-cleaning app — room-by-room routines, appliance care, stain rescue, and household sharing. Private by design. Live on the App Store.</p>
                   <div style="display:flex; gap:14px; flex-wrap:wrap;">
                     <a href="https://elbow-app.com" target="_blank" rel="noopener noreferrer" class="link-arrow" style="margin-top:0;">elbow-app.com →</a>
                     <a href="/projects/elbow/" class="link-arrow link-subtle" style="margin-top:0;">more →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tree-expand-wrap" id="tree-wrap-tapicure">
+            <div class="tree-line" style="cursor:pointer;" onclick="toggleTreeItem('tapicure')">
+              <span class="tree-connector">│   └── </span>
+              <button class="tree-entry nested" onclick="event.stopPropagation(); toggleTreeItem('tapicure')" role="treeitem" tabindex="0" aria-expanded="false" aria-controls="tree-body-tapicure">tapicure/</button>
+              <span class="tree-comment"># a business card, on your nail</span>
+              <span class="expand-icon dim" id="tree-icon-tapicure" style="font-size:10px; margin-left:8px;">+</span>
+            </div>
+            <div class="tree-item-body" id="tree-body-tapicure" style="max-height:0; overflow:hidden; transition:max-height 0.35s ease, opacity 0.35s ease; opacity:0;">
+              <div style="display:flex; align-items:flex-start;">
+                <span class="tree-connector" style="flex-shrink:0; visibility:hidden; line-height:1;">│   └── </span>
+                <div style="padding-bottom:12px; padding-top:2px;">
+                  <p class="sec" style="font-size:12px; line-height:1.7; padding-bottom:8px;">A tiny chip sealed inside a BIAB manicure. Someone taps your nail with their phone and your Instagram, booking page or website opens; change the link any time. Opening soon.</p>
+                  <div style="display:flex; gap:14px; flex-wrap:wrap;">
+                    <a href="https://www.tapicure.com" target="_blank" rel="noopener noreferrer" class="link-arrow" style="margin-top:0;">tapicure.com →</a>
+                    <a href="/projects/tapicure/" class="link-arrow link-subtle" style="margin-top:0;">more →</a>
                   </div>
                 </div>
               </div>
@@ -721,10 +744,15 @@
           </div>
         </div>
         <div style="margin-bottom:14px;">
-          <span class="badge badge-soon">coming soon</span>
-          <div class="card" style="opacity:0.6;">
-            <h2 class="g" style="font-size:13px; font-weight:500; margin-bottom:6px;">something's coming</h2>
-            <p class="w" style="font-size:13px; font-weight:300; line-height:1.6;">Not ready to talk about it yet.</p>
+          <span class="badge badge-soon">opening soon</span>
+          <div class="card featured" data-project-href="/projects/tapicure/" onclick="projectCardClick(event, this)" onkeydown="if(event.key==='Enter') location.href = this.dataset.projectHref;" role="link" tabindex="0" style="cursor:pointer;">
+            <h2 class="g" style="font-size:13px; font-weight:500; margin-bottom:6px;"><a href="/projects/tapicure/" style="color:inherit; text-decoration:none;">tapicure</a></h2>
+            <p class="w" style="font-size:13px; font-weight:300; margin-bottom:12px; line-height:1.6;">Your business card, on your nail. A tiny chip sits inside a BIAB manicure; someone taps your nail with their phone and your Instagram, booking page or website opens. Change the link from your phone any time — the chip stays. Ordering opens soon.</p>
+            <div style="margin-bottom:12px;"><span class="tag">nfc</span><span class="tag">typescript</span><span class="tag">cloudflare workers</span><span class="tag">d1</span><span class="tag">stripe</span></div>
+            <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
+              <a href="https://www.tapicure.com" target="_blank" rel="noopener noreferrer" class="link-arrow">tapicure.com →</a>
+              <a href="/projects/tapicure/" class="link-arrow link-subtle">more →</a>
+            </div>
           </div>
         </div>
         <hr class="divider">
